@@ -1,0 +1,8 @@
+__pycache__/
+*.so
+*.pyc
+mu_check
+w[0-9]*.txt
+final_state.pkl
+*_stage1.json.tmp
+radii_warm.npy
